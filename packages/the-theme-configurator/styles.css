@@ -1,0 +1,156 @@
+
+/* LISTS */
+
+ul li::marker {
+	color: var(--wp--custom--color--list-marker)
+}
+
+ul li::before {
+	background-color: var(--wp--custom--color--list-marker)
+}
+
+/* LINKS */
+
+:where(p,h1,h2,h3,h4,h5,h6,li) a {
+	color: var(--wp--custom--color--link-in-text);
+}
+
+:where(p,h1,h2,h3,h4,h5,h6,li) a:where(:hover, :focus) {
+	color: var(--wp--custom--color--link-in-text-hover);
+}
+
+/**
+ * To make the links clearly visible on the background, we make them the color of the text, as it should be visible.
+ * And to make the link different from the text, we add an underscore to them, this is not related to the color, but for now I decided that let it be here.
+ * And to make the interaction with the link visible, since the hover color should now also be like the text, remove the underline.
+ */
+:where(.has-text-color,.has-background) a {
+	color: currentColor;
+	text-decoration: underline;
+}
+
+:where(.has-text-color,.has-background) a:where(:hover, :focus) {
+	color: currentColor;
+}
+
+:where(p,h1,h2,h3,h4,h5,h6,li) a:where(:hover, :focus) {
+	text-decoration: none;
+}
+
+/* BUTTONS */
+
+:where(.wp-block-button.is-style-fill,.wp-block-button:not([class*="is-style"])) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--accent-and-interactivity-element);
+	color: var(--wp--custom--color--accent-and-interactivity-element-contrast);
+	border-color: var(--wp--custom--color--accent-and-interactivity-element)
+}
+
+:where(.wp-block-button.is-style-fill,.wp-block-button:not([class*="is-style"])) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--accent-and-interactivity-element-hover);
+	color: var(--wp--custom--color--accent-and-interactivity-element-contrast-hover);
+	border-color: var(--wp--custom--color--accent-and-interactivity-element-hover)
+}
+
+:where(.wp-block-button.is-style-accent-1) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-accent-1-background);
+	color: var(--wp--custom--color--button-accent-1-text);
+	border-color: var(--wp--custom--color--button-accent-1-border)
+}
+
+:where(.wp-block-button.is-style-accent-1) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-accent-1-background-hover);
+	color: var(--wp--custom--color--button-accent-1-text-hover);
+	border-color: var(--wp--custom--color--button-accent-1-border-hover)
+}
+
+:where(.wp-block-button.is-style-accent-2) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-accent-2-background);
+	color: var(--wp--custom--color--button-accent-2-text);
+	border-color: var(--wp--custom--color--button-accent-2-border)
+}
+
+:where(.wp-block-button.is-style-accent-2) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-accent-2-background-hover);
+	color: var(--wp--custom--color--button-accent-2-text-hover);
+	border-color: var(--wp--custom--color--button-accent-2-border-hover)
+}
+
+:where(.wp-block-button.is-style-accent-3) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-accent-3-background);
+	color: var(--wp--custom--color--button-accent-3-text);
+	border-color: var(--wp--custom--color--button-accent-3-border)
+}
+
+:where(.wp-block-button.is-style-accent-3) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-accent-3-background-hover);
+	color: var(--wp--custom--color--button-accent-3-text-hover);
+	border-color: var(--wp--custom--color--button-accent-3-border-hover)
+}
+
+:where(.wp-block-button.is-style-accent-4) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-accent-4-background);
+	color: var(--wp--custom--color--button-accent-4-text);
+	border-color: var(--wp--custom--color--button-accent-4-border)
+}
+
+:where(.wp-block-button.is-style-accent-4) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-accent-4-background-hover);
+	color: var(--wp--custom--color--button-accent-4-text-hover);
+	border-color: var(--wp--custom--color--button-accent-4-border-hover)
+}
+
+:where(.wp-block-button.is-style-accent-5) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-accent-5-background);
+	color: var(--wp--custom--color--button-accent-5-text);
+	border-color: var(--wp--custom--color--button-accent-5-border)
+}
+
+:where(.wp-block-button.is-style-accent-5) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-accent-5-background-hover);
+	color: var(--wp--custom--color--button-accent-5-text-hover);
+	border-color: var(--wp--custom--color--button-accent-5-border-hover)
+}
+
+:where(.wp-block-button.is-style-accent-6) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-accent-6-background);
+	color: var(--wp--custom--color--button-accent-6-text);
+	border-color: var(--wp--custom--color--button-accent-6-border)
+}
+
+:where(.wp-block-button.is-style-accent-6) :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-accent-6-background-hover);
+	color: var(--wp--custom--color--button-accent-6-text-hover);
+	border-color: var(--wp--custom--color--button-accent-6-border-hover)
+}
+
+:where(.wp-block-button.is-style-outline) :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-outline-background);
+	color: var(--wp--custom--color--button-outline-text);
+	border-color: var(--wp--custom--color--button-outline-border)
+}
+
+.is-style-outline :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-outline-background-hover);
+	color: var(--wp--custom--color--button-outline-text-hover);
+	border-color: var(--wp--custom--color--button-outline-border-hover)
+}
+
+.is-style-anchor :is(.wp-element-button,.wp-block-button__link) {
+	background-color: var(--wp--custom--color--button-anchor-background);
+	color: var(--wp--custom--color--button-anchor-text);
+	border-color: var(--wp--custom--color--button-anchor-border)
+}
+
+.is-style-anchor :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	background-color: var(--wp--custom--color--button-anchor-background-hover);
+	color: var(--wp--custom--color--button-anchor-text-hover);
+	border-color: var(--wp--custom--color--button-anchor-border-hover)
+}
+
+.is-style-link :is(.wp-element-button,.wp-block-button__link) {
+	color: var(--wp--custom--color--button-link-text);
+}
+
+.is-style-link :is(.wp-element-button,.wp-block-button__link):where(:hover, :focus) {
+	color: var(--wp--custom--color--button-link-text-hover);
+}
