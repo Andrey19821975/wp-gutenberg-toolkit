@@ -1,0 +1,9 @@
+{
+	"name": "@the-shared/load-script",
+	"version": "1.0.0",
+	"wpScriptModuleExports": "./src/index.ts",
+	"dependencies": {
+		"@the-shared/user-activation": "file:../user-activation",
+		"@the-shared/view-activation": "file:../view-activation"
+	}
+}

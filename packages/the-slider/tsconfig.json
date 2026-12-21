@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"lib": [ "DOM", "DOM.Iterable", "ESNext" ],
+		"moduleResolution": "node",
+		"jsx": "react-jsx",
+		"jsxImportSource": "react",
+		"strict": false,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"baseUrl": ".",
+		"paths": {
+			"@the-shared/*": [ "../the-shared/packages/*/src" ]
+		}
+	},
+	"include": [ "src" ]
+}

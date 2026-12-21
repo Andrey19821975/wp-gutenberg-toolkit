@@ -1,0 +1,5 @@
+{
+	"name": "@the-shared/document-ready",
+	"version": "1.0.0",
+	"wpScriptModuleExports": "./src/index.ts"
+}

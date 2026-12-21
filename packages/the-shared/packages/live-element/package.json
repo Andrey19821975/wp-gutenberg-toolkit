@@ -1,0 +1,8 @@
+{
+	"name": "@the-shared/live-element",
+	"version": "1.0.0",
+	"wpScriptModuleExports": "./src/index.ts",
+	"dependencies": {
+		"@the-shared/document-ready": "file:../document-ready"
+	}
+}

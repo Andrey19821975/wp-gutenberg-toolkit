@@ -1,0 +1,5 @@
+{
+	"name": "@the-shared/user-activation",
+	"version": "1.0.0",
+	"wpScriptModuleExports": "./src/index.ts"
+}

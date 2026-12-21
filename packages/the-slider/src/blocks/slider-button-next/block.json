@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "the-slider/slider-button-next",
+	"version": "1.0.0",
+	"title": "Next Slide",
+	"category": "the-slider",
+	"description": "Scrolls the nearest Slider to the next slide. Colors are intentionally not configurable here yet — style them with CSS until block state styling lands in core.",
+	"textdomain": "the-slider",
+	"ancestor": [ "the-slider/slider" ],
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": "Next slide"
+		},
+		"iconId": {
+			"type": "number"
+		},
+		"iconUrl": {
+			"type": "string"
+		},
+		"borderRadius": {
+			"type": "string",
+			"default": "50%"
+		},
+		"borderWidth": {
+			"type": "string",
+			"default": "1px"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"reusable": true,
+		"multiple": true,
+		"className": true,
+		"customClassName": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"dimensions": {
+			"minHeight": true,
+			"minWidth": true
+		}
+	},
+	"styles": [
+		{ "name": "fill", "label": "Fill" },
+		{ "name": "outline", "label": "Outline", "isDefault": true },
+		{ "name": "icon-only", "label": "Icon Only" }
+	],
+	"editorScript": "file:./editor.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,189 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "the-slider/slider",
+	"version": "1.2.0",
+	"title": "Slider",
+	"category": "the-slider",
+	"description": "The root slider container. Behaves like a Group for layout and styling purposes — configure the carousel (Embla) behavior, plugins and breakpoints here, then place a Wrapper, Progress, Pagination or Buttons Wrapper block inside.",
+	"keywords": [ "carousel", "embla", "slideshow" ],
+	"textdomain": "the-slider",
+	"attributes": {
+		"tagName": {
+			"type": "string",
+			"default": "div"
+		},
+		"templateLock": {
+			"type": [ "string", "boolean" ],
+			"enum": [ "all", "insert", "contentOnly", false ]
+		},
+
+		"slidesAlign": {
+			"type": "string",
+			"default": "center",
+			"enum": [ "start", "center", "end" ]
+		},
+		"axis": { "type": "string", "default": "x", "enum": [ "x", "y" ] },
+		"direction": { "type": "string", "default": "ltr", "enum": [ "ltr", "rtl" ] },
+		"containScroll": {
+			"type": "string",
+			"default": "trimSnaps",
+			"enum": [ "trimSnaps", "keepSnaps", "" ]
+		},
+		"dragFree": { "type": "boolean", "default": false },
+		"dragThreshold": { "type": "number", "default": 10 },
+		"loop": { "type": "boolean", "default": false },
+		"skipSnaps": { "type": "boolean", "default": false },
+		"duration": { "type": "number", "default": 25 },
+		"startSnap": { "type": "number", "default": 0 },
+		"slidesToScroll": {
+			"type": [ "number", "string" ],
+			"default": 1
+		},
+		"resize": { "type": "boolean", "default": true },
+		"active": { "type": "boolean", "default": true },
+
+		"hasAutoplay": { "type": "boolean", "default": false },
+		"autoplayDelay": { "type": "number", "default": 4000 },
+		"autoplayStopOnInteraction": { "type": "boolean", "default": true },
+		"autoplayStopOnMouseEnter": { "type": "boolean", "default": false },
+		"autoplayStopOnFocusIn": { "type": "boolean", "default": true },
+		"autoplayStopOnLastSnap": { "type": "boolean", "default": false },
+		"autoplayPlayOnInit": { "type": "boolean", "default": true },
+
+		"hasAutoScroll": { "type": "boolean", "default": false },
+		"autoScrollSpeed": { "type": "number", "default": 2 },
+		"autoScrollDirection": {
+			"type": "string",
+			"default": "forward",
+			"enum": [ "forward", "backward" ]
+		},
+		"autoScrollStopOnInteraction": { "type": "boolean", "default": true },
+
+		"hasFade": { "type": "boolean", "default": false },
+		"hasClassNames": { "type": "boolean", "default": false },
+
+		"breakpoints": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "object"
+			}
+		}
+	},
+	"supports": {
+		"__experimentalOnEnter": true,
+		"__experimentalOnMerge": true,
+		"__experimentalSettings": true,
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"ariaLabel": true,
+		"html": false,
+		"background": {
+			"backgroundImage": true,
+			"backgroundSize": true,
+			"gradient": true,
+			"__experimentalDefaultControls": {
+				"backgroundImage": true,
+				"gradient": true
+			}
+		},
+		"color": {
+			"gradients": true,
+			"heading": true,
+			"button": true,
+			"link": true,
+			"__experimentalDefaultControls": {
+				"background": true,
+				"text": true
+			}
+		},
+		"shadow": true,
+		"spacing": {
+			"margin": [ "top", "bottom" ],
+			"padding": true,
+			"blockGap": true,
+			"__experimentalDefaultControls": {
+				"padding": true,
+				"blockGap": true
+			}
+		},
+		"dimensions": {
+			"minHeight": true,
+			"minWidth": true
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true,
+			"__experimentalDefaultControls": {
+				"color": true,
+				"radius": true,
+				"style": true,
+				"width": true
+			}
+		},
+		"position": {
+			"sticky": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"__experimentalFontFamily": true,
+			"__experimentalFontWeight": true,
+			"__experimentalFontStyle": true,
+			"__experimentalTextTransform": true,
+			"__experimentalTextDecoration": true,
+			"__experimentalLetterSpacing": true,
+			"__experimentalDefaultControls": {
+				"fontSize": true
+			}
+		},
+		"layout": {
+			"allowSwitching": true,
+			"allowSizingOnChildren": true
+		},
+		"interactivity": {
+			"clientNavigation": true
+		},
+		"allowedBlocks": true,
+		"multiple": true,
+		"reusable": true,
+		"className": true,
+		"customClassName": true
+	},
+	"providesContext": {
+		"the-slider/axis": "axis",
+		"the-slider/slidesAlign": "slidesAlign",
+		"the-slider/direction": "direction",
+		"the-slider/containScroll": "containScroll",
+		"the-slider/dragFree": "dragFree",
+		"the-slider/dragThreshold": "dragThreshold",
+		"the-slider/loop": "loop",
+		"the-slider/skipSnaps": "skipSnaps",
+		"the-slider/duration": "duration",
+		"the-slider/startSnap": "startSnap",
+		"the-slider/slidesToScroll": "slidesToScroll",
+		"the-slider/resize": "resize",
+		"the-slider/active": "active",
+		"the-slider/hasAutoplay": "hasAutoplay",
+		"the-slider/autoplayDelay": "autoplayDelay",
+		"the-slider/autoplayStopOnInteraction": "autoplayStopOnInteraction",
+		"the-slider/autoplayStopOnMouseEnter": "autoplayStopOnMouseEnter",
+		"the-slider/autoplayStopOnFocusIn": "autoplayStopOnFocusIn",
+		"the-slider/autoplayStopOnLastSnap": "autoplayStopOnLastSnap",
+		"the-slider/autoplayPlayOnInit": "autoplayPlayOnInit",
+		"the-slider/hasAutoScroll": "hasAutoScroll",
+		"the-slider/autoScrollSpeed": "autoScrollSpeed",
+		"the-slider/autoScrollDirection": "autoScrollDirection",
+		"the-slider/autoScrollStopOnInteraction": "autoScrollStopOnInteraction",
+		"the-slider/hasFade": "hasFade",
+		"the-slider/hasClassNames": "hasClassNames",
+		"the-slider/breakpoints": "breakpoints"
+	},
+	"editorScript": "file:./editor.js",
+	"viewScriptModule": "file:./module.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css"
+}

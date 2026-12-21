@@ -1,0 +1,37 @@
+{
+	"name": "the-slider",
+	"private": true,
+	"version": "1.0.0",
+	"scripts": {
+		"build": "node scripts/build.mjs && node scripts/after-build.mjs",
+		"watch": "node scripts/build.mjs --watch"
+	},
+	"wpPlugin": {
+		"name": "theSlider",
+		"scriptGlobal": "theSlider",
+		"packageNamespace": "the-slider",
+		"externalNamespaces": {
+			"the-shared": {
+				"handlePrefix": "@the-shared/"
+			}
+		}
+	},
+	"dependencies": {
+		"@wordpress/block-editor": "*",
+		"@wordpress/blocks": "*",
+		"@wordpress/components": "*",
+		"@wordpress/data": "*",
+		"@wordpress/element": "*",
+		"@wordpress/i18n": "*",
+		"@wordpress/icons": "*",
+		"embla-carousel": "9.0.0-rc02",
+		"embla-carousel-auto-scroll": "9.0.0-rc02",
+		"embla-carousel-autoplay": "9.0.0-rc02",
+		"embla-carousel-class-names": "9.0.0-rc02",
+		"embla-carousel-fade": "9.0.0-rc02"
+	},
+	"devDependencies": {
+		"@types/wordpress__block-editor": "*",
+		"@wordpress/build": "*"
+	}
+}

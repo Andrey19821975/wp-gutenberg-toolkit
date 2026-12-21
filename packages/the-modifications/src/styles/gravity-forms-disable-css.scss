@@ -1,0 +1,5 @@
+//noinspection CssUnusedSymbol
+
+.components-panel:has(.dashicon-gravityforms) .components-panel__body:not(:first-child):not(:last-child) {
+	display: none !important;
+}

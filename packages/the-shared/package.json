@@ -1,0 +1,18 @@
+{
+	"name": "@the-shared/main",
+	"version": "1.0.0",
+	"scripts": {
+		"build": "wp-build"
+	},
+	"wpPlugin": {
+		"name": "theShared",
+		"scriptGlobal": "theShared",
+		"packageNamespace": "the-shared"
+	},
+	"workspaces": [
+		"./packages/*"
+	],
+	"devDependencies": {
+		"@wordpress/build": "*"
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"name": "@the-shared/view-activation",
+	"version": "1.0.0",
+	"wpScriptModuleExports": "./src/index.ts",
+	"dependencies": {
+		"@the-shared/live-element": "file:../live-element"
+	}
+}

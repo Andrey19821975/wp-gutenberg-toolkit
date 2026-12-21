@@ -1,0 +1,5 @@
+// Dynamic block (see block.json "render" + render.php) — see
+// slider-progress/templates/save.tsx for the rationale.
+export function save(): null {
+	return null;
+}

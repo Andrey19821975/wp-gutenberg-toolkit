@@ -1,0 +1,88 @@
+// Shared styling for the-slider/slider-button-prev and
+// slider-button-next — identical besides the icon and click handler (both
+// in JS/PHP, not here), so the CSS lives in one place instead of being
+// duplicated verbatim across both blocks' main.scss files.
+//
+// Usage in each block's styles/main.scss:
+//   @use '../../../shared/button-mixins' as button;
+//   @include button.the-slider-button-base;
+//   @include button.the-slider-button-styles;
+
+@mixin the-slider-button-base {
+	.the-slider-button {
+		// Sits inside a .wp-block-the-slider-slider-buttons wrapper that has
+		// pointer-events: none — buttons opt back in so they stay clickable.
+		pointer-events: auto;
+		position: relative;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+		width: var(--the-slider-button-size, 48px);
+		height: var(--the-slider-button-size, 48px);
+		padding: 0;
+		border-radius: var(--the-slider-button-radius, 50%);
+		border-style: solid;
+		border-width: var(--the-slider-button-border-width, 1px);
+		border-color: currentColor;
+		background: transparent;
+		color: inherit;
+		transition: transform 0.2s, opacity 0.2s;
+
+		&[disabled] {
+			opacity: 0.35;
+			cursor: default;
+		}
+
+		&__icon {
+			width: 55%;
+			height: 55%;
+			max-width: 24px;
+			max-height: 24px;
+		}
+
+		&__text {
+			&.screen-reader-text {
+				border: 0;
+				clip: rect(1px, 1px, 1px, 1px);
+				clip-path: inset(50%);
+				height: 1px;
+				margin: -1px;
+				overflow: hidden;
+				padding: 0;
+				position: absolute;
+				width: 1px;
+				word-wrap: normal !important;
+			}
+		}
+	}
+}
+
+@mixin the-slider-button-styles {
+	.is-style-fill .the-slider-button,
+	.the-slider-button.is-style-fill {
+		// The icon SVG uses currentColor for its stroke/fill (see the
+		// icon-prep instructions in the Icon panel help text) — flipping the
+		// button's own text color to the theme's background color makes the
+		// icon read clearly against the filled background, with no separate
+		// color control needed (per the "no color settings here" decision).
+		background: currentColor;
+		color: var(--wp--preset--color--background, #fff);
+	}
+
+	.is-style-icon-only .the-slider-button,
+	.the-slider-button.is-style-icon-only {
+		border: none;
+		background: transparent;
+		width: var(--the-slider-button-icon-only-size, 32px);
+		height: var(--the-slider-button-icon-only-size, 32px);
+	}
+}
+
+// Editor-only: the Icon panel's help text under the Icon control.
+@mixin the-slider-button-icon-help {
+	.the-slider-button-icon-help {
+		font-size: 12px;
+		color: #757575;
+	}
+}

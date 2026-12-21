@@ -1,0 +1,13 @@
+{
+	"extends": "@sumotto/configs/wp/tsconfig.json",
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"@the-shared/*": ["../the-shared/packages/*/src"]
+		}
+	},
+	"include": [
+		"src",
+		"../the-shared/packages"
+	]
+}

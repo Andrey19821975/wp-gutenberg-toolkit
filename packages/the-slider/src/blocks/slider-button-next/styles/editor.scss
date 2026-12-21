@@ -1,0 +1,4 @@
+// Shared with slider-button-prev — see shared/button-mixins.scss.
+@use '../../../shared/button-mixins' as button;
+
+@include button.the-slider-button-icon-help;

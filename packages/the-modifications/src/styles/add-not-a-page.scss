@@ -1,0 +1,17 @@
+.tm-not-a-page-panel {
+	.tm-not-a-page-panel__row {
+		margin-block-end: 16px;
+
+		&:last-child {
+			margin-block-end: 0;
+		}
+	}
+
+	.components-radio-control__option {
+		margin-block-end: 8px;
+
+		&:last-child {
+			margin-block-end: 0;
+		}
+	}
+}

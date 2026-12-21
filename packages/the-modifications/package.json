@@ -1,0 +1,28 @@
+{
+	"name": "the-modifications",
+	"scripts": {
+		"build": "wp-scripts build --experimental-modules",
+		"start": "wp-scripts start --experimental-modules --config-name default --hot",
+		"watch": "wp-scripts start --experimental-modules",
+		"watch:modules": "wp-scripts start --experimental-modules --config-name modules"
+	},
+	"devDependencies": {
+		"@sumotto/configs": "^0.0.39",
+		"style-loader": "^4.0.0"
+	},
+	"dependencies": {
+		"@wordpress/api-fetch": "*",
+		"@wordpress/blocks": "*",
+		"@wordpress/components": "*",
+		"@wordpress/data": "*",
+		"@wordpress/dom-ready": "*",
+		"@wordpress/element": "*",
+		"@wordpress/hooks": "*",
+		"@wordpress/i18n": "*",
+		"@wordpress/icons": "*",
+		"@wordpress/notices": "*",
+		"dialog-polyfill": "^0.5.6",
+		"lightningcss-wasm": "^1.31.1",
+		"postcss": "^8.5.14"
+	}
+}

@@ -1,0 +1,30 @@
+:root :where(
+	.wp-block-the-slider-slider-buttons.is-style-inside,
+	.wp-block-the-slider-slider-buttons.is-style-outside
+) {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	pointer-events: none;
+}
+
+:root :where(.is-layout-flow) > :is(
+	.wp-block-the-slider-slider-buttons.is-style-inside,
+	.wp-block-the-slider-slider-buttons.is-style-outside
+) {
+	margin-block-start: 0;
+}
+
+:root :where(.wp-block-the-slider-slider-buttons.is-style-inside) {
+	width: 100%;
+}
+
+:root :where(.wp-block-the-slider-slider-buttons.is-style-outside) {
+	width: min(100vw, calc(100% + var(--the-slider-buttons-outside-offset, 48px) * 2));
+}
+
+.wp-block-the-slider-slider,
+.the-slider-wrapper__stage  {
+	position: relative;
+}

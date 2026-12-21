@@ -1,0 +1,19 @@
+// Base/fallback carousel styling. The authoritative, breakpoint-aware
+// carousel CSS is generated per-instance in render.php (frontend) and
+// edit.tsx (editor preview) inside a `@layer the-slider-carousel` block —
+// this file only provides safe fallbacks so the block still looks and
+// behaves correctly even before that inline <style> is present (e.g. if a
+// cache serves the block markup without the <head>/<style> tag).
+.the-slider-wrapper__stage {
+	max-width: 100%;
+}
+
+.the-slider-wrapper__viewport {
+	max-width: 100%;
+}
+
+.the-slider-wrapper__track {
+	// When the carousel is off (no CSS emitted by render.php targeting this
+	// track), the block simply falls back to its own Layout/Group support
+	// styles — nothing to override here.
+}

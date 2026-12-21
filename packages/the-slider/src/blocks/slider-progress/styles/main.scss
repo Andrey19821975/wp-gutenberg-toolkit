@@ -1,0 +1,11 @@
+.wp-block-the-slider-slider-progress {
+	// Reserve space for the largest (active) dot up front so the container
+	// never grows/shrinks — and nothing below it jumps — when the active
+	// dot's size transitions in or out.
+	min-height: var(--the-slider-dot-size-active, calc(var(--the-slider-dot-size, 8px) * 1.6));
+}
+
+.the-slider-dot {
+	display: inline-flex;
+	transition: width 0.3s, height 0.3s, background 0.3s, border-color 0.3s;
+}

@@ -1,0 +1,11 @@
+.wp-block-the-slider-slider-slide {
+	// The Wrapper's track (rendered by render.php/utils.ts) only sets
+	// display/direction/gap on itself, deliberately leaving each slide's own
+	// flex sizing here, where normal class-selector specificity applies (an
+	// ID-selector rule on the track would otherwise always win and silently
+	// override any configured width). flex-shrink: 0 keeps slides from being
+	// squeezed smaller than their sized width when the track overflows —
+	// that overflow is exactly what the carousel scrolls through.
+	flex: 0 0 var(--the-slider-slide-width, var(--the-slider-wrapper-slide-width, 100%));
+	max-width: 100%;
+}

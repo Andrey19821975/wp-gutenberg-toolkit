@@ -1,0 +1,21 @@
+// The Slider block has no visual styles of its own — it behaves exactly
+// like core/group (supports are copied 1:1). All slider-specific styling
+// lives on the Wrapper/Slide/Progress/Pagination/Buttons blocks.
+//
+// One exception: hiding the Buttons/Progress/Pagination controls when the
+// carousel has nothing to scroll (module.ts toggles this class on those
+// blocks' own root nodes based on the live Embla scroll snap count). It
+// lives here, on the Slider's own stylesheet, because the Slider block is
+// the one guaranteed ancestor whose style.css is always enqueued whenever
+// any of those child blocks can possibly exist on the page.
+// Must out-specificity WordPress core's own inline layout-support CSS
+// (e.g. `.wp-block-the-slider-slider-buttons-is-layout-flex { display: flex }`),
+// which is a single class selector emitted after this stylesheet in the
+// page. A single-class `.the-slider-controls--hidden { display: none }`
+// rule ties on specificity and loses on source order. Doubling the class
+// selector bumps specificity above any single-class core rule regardless
+// of which block (Buttons, Progress, Pagination, or a bare button with no
+// wrapper) the class ends up on.
+.the-slider-controls--hidden.the-slider-controls--hidden {
+	display: none;
+}

@@ -16,6 +16,9 @@ Each package is a standalone plugin with its own README.
 | --- | --- | --- |
 | [**The Theme Configurator**](packages/the-theme-configurator) | Visual editor for `theme.json` design tokens: palette, semantic colors, color schemes as section style variations. Commits changes to GitLab. | PHP · TypeScript · React · `@wordpress/data` · REST API |
 | [**The To AVIF**](packages/the-to-avif) | WEBP → AVIF media migration: content URL replacement, orphan cleanup, oversized originals, broken `-scaled` metadata. | PHP · AJAX batch processing |
+| [**The Slider**](packages/the-slider) | Fully editable slider and carousel blocks on Embla Carousel, with breakpoints, autoplay, auto scroll and fade. | Block API · Script Modules · TypeScript · React |
+| [**The Modifications**](packages/the-modifications) | 60+ toggleable modules: Critical CSS, font loading without layout shift, lazy third-party scripts, Cover/Query Loop/Navigation enhancements, Gravity Forms fixes. | PHP · TypeScript · React |
+| [**The Shared**](packages/the-shared) | Shared ES modules for the Script Modules API: `documentReady`, `liveElement`, `viewElement`, lazy script loading on interaction or visibility. Required by The Slider and The Modifications. | TypeScript · Script Modules |
 
 More packages are on the way.
 
