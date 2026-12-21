@@ -1,0 +1,29 @@
+.tablenav .tablenav-pages {
+	margin: 8px 0;
+}
+
+.tablenav .tablenav-pages .page-numbers {
+	display: inline-block;
+	min-width: 28px;
+	padding: 2px 8px;
+	margin: 0 2px;
+	border: 1px solid var(--wp-admin-theme-color, #2271b1);
+	border-radius: 2px;
+	background: #f6f7f7;
+	color: var(--wp-admin-theme-color, #2271b1);
+	text-decoration: none;
+	line-height: 1.8;
+	text-align: center;
+}
+
+.tablenav .tablenav-pages .page-numbers:hover {
+	background: #f0f0f1;
+	color: var(--wp-admin-theme-color-darker-20, #0a4b78);
+}
+
+.tablenav .tablenav-pages .page-numbers.current {
+	background: var(--wp-admin-theme-color, #2271b1);
+	border-color: var(--wp-admin-theme-color, #2271b1);
+	color: #fff;
+}
+
